@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mitjansDeTransport>
+  <bicicleta velocitat_maxima="50km/h"/>
+  <patinet velocitat_maxima="100 km/h"/>
+</mitjansDeTransport>

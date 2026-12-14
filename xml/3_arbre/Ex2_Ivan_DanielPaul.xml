@@ -1,14 +1,52 @@
-DevAppMobile
- Front_end @id="Dev1"
-Mobile @id="fe1"
-Persona @id="per1"
-Web @id="fe2"
-Persona @id="per2"
-Back_end @id="Dev2"
-Java @id="be1"
-Persona @id="per3"
-Data_base @id="DB1"
-Oracle @id="db1"
-Persona @id="per4"
-FireBase @id="db2"
-Persona @id="per5"
+<DevAppMobile>
+    
+    <Front_end id="Dev1">       
+        <Mobile id="fe1">
+            <Persona id="per1">
+                <nom>Daniel Paul Ivan</nom>
+                <dni>Y1582500V</dni>
+                <telf>642036810</telf>
+                <mail>danielpaulivan@iesmontsia.org</mail>
+            </Persona>
+        </Mobile>                        
+        <Web id="fe2">
+            <Persona id="per2">
+                <nom>Pau Subirats</nom>
+                <dni>40830008H</dni>
+                <telf>636986487</telf>
+                <mail>pausubirats@iesmontsia.org</mail>
+            </Persona>
+        </Web>    
+    </Front_end>
+
+    <Back_end id="Dev2">
+        <Java id="be1">
+            <Persona id="per3">
+                <nom>Pol Seret Aguilar</nom>
+                <dni>478425332H</dni>
+                <telf>602838635</telf>
+                <mail>paulseretaguilar@iesmontsia.org</mail>
+            </Persona>
+        </Java>
+    </Back_end>
+    
+    <Data_base id="DB1">
+        <Oracle id="db1">
+            <Persona id="per4">
+                <nom>Hugo Burruecos Santiago</nom>
+                <dni>666999619Z</dni>
+                <telf>666999669</telf>
+                <mail>hugoburruecossantiago@iesmontsia.org</mail>
+            </Persona>
+        </Oracle>        
+        <FireBase id="db2">
+            <Persona id="per5">
+                <nom>Ekaitz Sergio</nom>
+                <dni>642642067V</dni>
+                <telf>674206667</telf>
+                <mail>ekaitzsergio@iesmontsia.org</mail>
+            </Persona>
+        </FireBase>
+    </Data_base>
+
+</DevAppMobile>
